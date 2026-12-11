@@ -1,0 +1,64 @@
+Model,Event,Windows,Wells,Recall
+Gradient Boosting,1 - Abrupt increase of BSW,29,3,0.5172413793103449
+Gradient Boosting,2 - Spurious closure of DHSV,62,6,1.0
+Gradient Boosting,3 - Severe slugging,1875,2,0.5197333333333334
+Gradient Boosting,4 - Flow instability,7901,7,0.6944690545500569
+Gradient Boosting,5 - Rapid productivity loss,38,3,0.9736842105263158
+Gradient Boosting,6 - Quick restriction in PCK,40,1,0.7375
+Gradient Boosting,7 - Scaling in PCK,97,4,0.8195876288659794
+Gradient Boosting,8 - Hydrate in production line,457,9,0.8927789934354485
+Gradient Boosting,9 - Hydrate in service line,56,2,0.5625
+Random Forest,1 - Abrupt increase of BSW,29,3,0.3620689655172414
+Random Forest,2 - Spurious closure of DHSV,62,6,0.9516129032258065
+Random Forest,3 - Severe slugging,1875,2,0.7978666666666666
+Random Forest,4 - Flow instability,7901,7,0.5523984305784078
+Random Forest,5 - Rapid productivity loss,38,3,1.0
+Random Forest,6 - Quick restriction in PCK,40,1,0.5125
+Random Forest,7 - Scaling in PCK,97,4,0.9639175257731959
+Random Forest,8 - Hydrate in production line,457,9,0.8719912472647703
+Random Forest,9 - Hydrate in service line,56,2,0.10714285714285714
+Decision Tree,1 - Abrupt increase of BSW,29,3,0.4482758620689655
+Decision Tree,2 - Spurious closure of DHSV,62,6,0.8629032258064516
+Decision Tree,3 - Severe slugging,1875,2,0.4496
+Decision Tree,4 - Flow instability,7901,7,0.5530312618655866
+Decision Tree,5 - Rapid productivity loss,38,3,0.4342105263157895
+Decision Tree,6 - Quick restriction in PCK,40,1,0.25
+Decision Tree,7 - Scaling in PCK,97,4,0.8969072164948454
+Decision Tree,8 - Hydrate in production line,457,9,0.8938730853391685
+Decision Tree,9 - Hydrate in service line,56,2,0.9464285714285714
+SVM (RBF),1 - Abrupt increase of BSW,29,3,0.1724137931034483
+SVM (RBF),2 - Spurious closure of DHSV,62,6,0.23387096774193547
+SVM (RBF),3 - Severe slugging,1875,2,0.05386666666666667
+SVM (RBF),4 - Flow instability,7901,7,0.33318567269965826
+SVM (RBF),5 - Rapid productivity loss,38,3,0.9078947368421053
+SVM (RBF),6 - Quick restriction in PCK,40,1,0.0
+SVM (RBF),7 - Scaling in PCK,97,4,0.5515463917525774
+SVM (RBF),8 - Hydrate in production line,457,9,0.5612691466083151
+SVM (RBF),9 - Hydrate in service line,56,2,0.10714285714285714
+Logistic Regression,1 - Abrupt increase of BSW,29,3,0.7586206896551724
+Logistic Regression,2 - Spurious closure of DHSV,62,6,0.9032258064516129
+Logistic Regression,3 - Severe slugging,1875,2,0.3256
+Logistic Regression,4 - Flow instability,7901,7,0.8166687761042906
+Logistic Regression,5 - Rapid productivity loss,38,3,1.0
+Logistic Regression,6 - Quick restriction in PCK,40,1,1.0
+Logistic Regression,7 - Scaling in PCK,97,4,0.9948453608247423
+Logistic Regression,8 - Hydrate in production line,457,9,0.8862144420131292
+Logistic Regression,9 - Hydrate in service line,56,2,0.9375
+Isolation Forest,1 - Abrupt increase of BSW,29,3,0.0
+Isolation Forest,2 - Spurious closure of DHSV,62,6,0.46774193548387094
+Isolation Forest,3 - Severe slugging,1875,2,0.9741333333333333
+Isolation Forest,4 - Flow instability,7901,7,0.27053537526895327
+Isolation Forest,5 - Rapid productivity loss,38,3,0.618421052631579
+Isolation Forest,6 - Quick restriction in PCK,40,1,0.0
+Isolation Forest,7 - Scaling in PCK,97,4,0.05154639175257732
+Isolation Forest,8 - Hydrate in production line,457,9,0.8676148796498906
+Isolation Forest,9 - Hydrate in service line,56,2,0.5535714285714286
+K-Means (distance),1 - Abrupt increase of BSW,29,3,0.4482758620689655
+K-Means (distance),2 - Spurious closure of DHSV,62,6,0.75
+K-Means (distance),3 - Severe slugging,1875,2,0.9837333333333333
+K-Means (distance),4 - Flow instability,7901,7,0.5237311732692065
+K-Means (distance),5 - Rapid productivity loss,38,3,0.6973684210526315
+K-Means (distance),6 - Quick restriction in PCK,40,1,0.0
+K-Means (distance),7 - Scaling in PCK,97,4,0.9381443298969072
+K-Means (distance),8 - Hydrate in production line,457,9,1.0
+K-Means (distance),9 - Hydrate in service line,56,2,0.5625

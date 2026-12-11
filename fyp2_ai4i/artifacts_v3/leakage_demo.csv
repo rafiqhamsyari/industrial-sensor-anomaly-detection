@@ -1,0 +1,3 @@
+Evaluation,pr_auc,f1,test_rows,failure_share_in_test
+"Wrong: oversample first, then split",1.0,0.999,3865,0.5
+"Right: split first, oversample train only",0.851,0.835,2000,0.034

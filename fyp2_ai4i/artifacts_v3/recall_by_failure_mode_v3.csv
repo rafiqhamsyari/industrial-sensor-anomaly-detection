@@ -1,0 +1,21 @@
+Model,Mode,Test cases,Detected,Recall
+Gradient Boosting,TWF – Tool wear failure,10,2,0.2
+Gradient Boosting,HDF – Heat dissipation failure,29,29,1.0
+Gradient Boosting,PWF – Power failure,13,13,1.0
+Gradient Boosting,OSF – Overstrain failure,16,16,1.0
+Gradient Boosting,RNF – Random failure,4,0,0.0
+Random Forest,TWF – Tool wear failure,10,2,0.2
+Random Forest,HDF – Heat dissipation failure,29,26,0.897
+Random Forest,PWF – Power failure,13,13,1.0
+Random Forest,OSF – Overstrain failure,16,14,0.875
+Random Forest,RNF – Random failure,4,0,0.0
+Isolation Forest,TWF – Tool wear failure,10,2,0.2
+Isolation Forest,HDF – Heat dissipation failure,29,4,0.138
+Isolation Forest,PWF – Power failure,13,9,0.692
+Isolation Forest,OSF – Overstrain failure,16,10,0.625
+Isolation Forest,RNF – Random failure,4,0,0.0
+K-Means (distance),TWF – Tool wear failure,10,1,0.1
+K-Means (distance),HDF – Heat dissipation failure,29,6,0.207
+K-Means (distance),PWF – Power failure,13,13,1.0
+K-Means (distance),OSF – Overstrain failure,16,5,0.312
+K-Means (distance),RNF – Random failure,4,1,0.25

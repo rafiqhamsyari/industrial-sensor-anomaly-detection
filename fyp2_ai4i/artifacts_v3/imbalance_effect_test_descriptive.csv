@@ -1,0 +1,26 @@
+Algorithm,Strategy,precision,recall,f1,pr_auc,alerts_per_1000
+Logistic Regression,No handling,0.619,0.1912,0.2921,0.481,10.5
+Logistic Regression,Class weights,0.172,0.8676,0.2871,0.4452,171.5
+Logistic Regression,Random oversampling,0.172,0.8676,0.2871,0.4492,171.5
+Logistic Regression,Random undersampling,0.1488,0.8971,0.2552,0.4114,205.0
+Logistic Regression,SMOTE,0.1737,0.8529,0.2886,0.4389,167.0
+Decision Tree,No handling,0.75,0.75,0.75,0.571,34.0
+Decision Tree,Class weights,0.7231,0.6912,0.7068,0.5103,32.5
+Decision Tree,Random oversampling,0.7966,0.6912,0.7402,0.5611,29.5
+Decision Tree,Random undersampling,0.2276,0.8971,0.3631,0.2077,134.0
+Decision Tree,SMOTE,0.5204,0.75,0.6145,0.3988,49.0
+Random Forest,No handling,0.8983,0.7794,0.8346,0.8685,29.5
+Random Forest,Class weights,0.9074,0.7206,0.8033,0.8531,27.0
+Random Forest,Random oversampling,0.8983,0.7794,0.8346,0.8513,29.5
+Random Forest,Random undersampling,0.255,0.9412,0.4013,0.74,125.5
+Random Forest,SMOTE,0.6196,0.8382,0.7125,0.8108,46.0
+Gradient Boosting,No handling,0.9107,0.75,0.8226,0.8841,28.0
+Gradient Boosting,Class weights,0.8769,0.8382,0.8571,0.9041,32.5
+Gradient Boosting,Random oversampling,0.8571,0.7941,0.8244,0.8939,31.5
+Gradient Boosting,Random undersampling,0.2896,0.9412,0.4429,0.7539,110.5
+Gradient Boosting,SMOTE,0.6522,0.8824,0.75,0.8921,46.0
+SVM (RBF),No handling,0.8846,0.3382,0.4894,0.7438,13.0
+SVM (RBF),Class weights,0.2955,0.9559,0.4514,0.6495,110.0
+SVM (RBF),Random oversampling,0.2844,0.9118,0.4336,0.7224,109.0
+SVM (RBF),Random undersampling,0.2,0.9118,0.328,0.5977,155.0
+SVM (RBF),SMOTE,0.3024,0.9118,0.4542,0.7177,102.5

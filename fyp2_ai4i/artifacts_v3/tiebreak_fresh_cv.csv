@@ -1,0 +1,4 @@
+,mean PR-AUC,std across folds
+Random Forest,0.8831,0.0315
+Gradient Boosting,0.8757,0.0272
+Decision Tree,0.8489,0.0478

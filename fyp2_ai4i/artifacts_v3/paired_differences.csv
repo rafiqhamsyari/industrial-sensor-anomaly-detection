@@ -1,0 +1,11 @@
+Model A,Model B,F1 diff (A-B),F1 95% CI,PR-AUC diff (A-B),PR-AUC 95% CI,Clear difference in F1?
+Gradient Boosting,Decision Tree,0.029,"[0.01, 0.06]",0.044,"[0.01, 0.08]",yes
+Gradient Boosting,Random Forest,0.058,"[0.02, 0.11]",0.022,"[0.00, 0.05]",yes
+Gradient Boosting,SVM (RBF),0.137,"[0.08, 0.20]",0.098,"[0.04, 0.16]",yes
+Gradient Boosting,Logistic Regression,0.404,"[0.31, 0.51]",0.419,"[0.32, 0.53]",yes
+Decision Tree,Random Forest,0.029,"[-0.01, 0.07]",-0.022,"[-0.05, -0.00]",no
+Decision Tree,SVM (RBF),0.109,"[0.05, 0.17]",0.054,"[-0.00, 0.12]",yes
+Decision Tree,Logistic Regression,0.375,"[0.28, 0.47]",0.375,"[0.27, 0.48]",yes
+Random Forest,SVM (RBF),0.079,"[0.01, 0.15]",0.076,"[0.03, 0.14]",yes
+Random Forest,Logistic Regression,0.346,"[0.25, 0.45]",0.397,"[0.30, 0.50]",yes
+SVM (RBF),Logistic Regression,0.267,"[0.17, 0.37]",0.321,"[0.23, 0.42]",yes

@@ -1,0 +1,19 @@
+Algorithm,Failure : normal ratio in training,pr_auc_mean,pr_auc_std
+Random Forest,1 : 1,0.7158,0.0547
+Random Forest,1 : 2,0.7646,0.0912
+Random Forest,1 : 5,0.8368,0.0455
+Random Forest,1 : 10,0.8734,0.0316
+Random Forest,1 : 20,0.8763,0.0302
+Random Forest,1 : 29 (all data),0.8829,0.0265
+Gradient Boosting,1 : 1,0.5865,0.1402
+Gradient Boosting,1 : 2,0.7273,0.1023
+Gradient Boosting,1 : 5,0.8087,0.0484
+Gradient Boosting,1 : 10,0.8346,0.0432
+Gradient Boosting,1 : 20,0.8387,0.0348
+Gradient Boosting,1 : 29 (all data),0.8606,0.0299
+Logistic Regression,1 : 1,0.4597,0.0322
+Logistic Regression,1 : 2,0.4816,0.0212
+Logistic Regression,1 : 5,0.4925,0.0321
+Logistic Regression,1 : 10,0.493,0.0341
+Logistic Regression,1 : 20,0.4964,0.0342
+Logistic Regression,1 : 29 (all data),0.4958,0.0348

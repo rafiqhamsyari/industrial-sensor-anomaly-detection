@@ -1,0 +1,11 @@
+Algorithm,Features,roc_auc,pr_auc
+Logistic Regression,Raw (5 sensors),0.908,0.4034
+Logistic Regression,Engineered (8 features),0.9376,0.4452
+Decision Tree,Raw (5 sensors),0.7603,0.3756
+Decision Tree,Engineered (8 features),0.8409,0.5103
+Random Forest,Raw (5 sensors),0.9621,0.7854
+Random Forest,Engineered (8 features),0.9789,0.8531
+Gradient Boosting,Raw (5 sensors),0.9641,0.8194
+Gradient Boosting,Engineered (8 features),0.979,0.9041
+SVM (RBF),Raw (5 sensors),0.9679,0.6339
+SVM (RBF),Engineered (8 features),0.9707,0.6495

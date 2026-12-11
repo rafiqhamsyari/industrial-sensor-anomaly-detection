@@ -1,0 +1,87 @@
+{
+  "split": {
+    "train": 8000,
+    "test": 2000,
+    "test_failures": 68,
+    "train_failures": 271
+  },
+  "strategy_chosen": {
+    "Logistic Regression": "No handling",
+    "Decision Tree": "No handling",
+    "Random Forest": "No handling",
+    "Gradient Boosting": "Class weights",
+    "SVM (RBF)": "No handling"
+  },
+  "tuned_params": {
+    "Logistic Regression": {
+      "C": 1
+    },
+    "Decision Tree": {
+      "max_depth": 6,
+      "min_samples_leaf": 10
+    },
+    "Random Forest": {
+      "max_depth": 12,
+      "min_samples_leaf": 2
+    },
+    "Gradient Boosting": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "max_iter": 100
+    },
+    "SVM (RBF)": {
+      "C": 100,
+      "gamma": 0.05
+    }
+  },
+  "thresholds": {
+    "Logistic Regression": 0.21965476882702115,
+    "Decision Tree": 0.38461538461538464,
+    "Random Forest": 0.5132857142857145,
+    "Gradient Boosting": 0.9143650551920723,
+    "SVM (RBF)": -0.43122654416981043,
+    "Isolation Forest": 0.570942881908251,
+    "K-Means (distance)": 3.507207417054694,
+    "Local Outlier Factor": 1.2510021273391296,
+    "One-Class SVM": -16.503103488480047
+  },
+  "best_by_cv": "Random Forest",
+  "best_by_test_f1": "Gradient Boosting",
+  "cv_pr_auc_tuned": {
+    "Random Forest": 0.8877461918514713,
+    "Gradient Boosting": 0.8801085904847179,
+    "Decision Tree": 0.863516588584279,
+    "SVM (RBF)": 0.7536631466656569,
+    "Logistic Regression": 0.49580667133891554
+  },
+  "leakage_demo": [
+    {
+      "Evaluation": "Wrong: oversample first, then split",
+      "pr_auc": 1.0,
+      "f1": 0.999,
+      "test_rows": 3865,
+      "failure_share_in_test": 0.5
+    },
+    {
+      "Evaluation": "Right: split first, oversample train only",
+      "pr_auc": 0.851,
+      "f1": 0.835,
+      "test_rows": 2000,
+      "failure_share_in_test": 0.034
+    }
+  ],
+  "tiebreak_fresh_cv": {
+    "Random Forest": {
+      "mean PR-AUC": 0.8831,
+      "std across folds": 0.0315
+    },
+    "Gradient Boosting": {
+      "mean PR-AUC": 0.8757,
+      "std across folds": 0.0272
+    },
+    "Decision Tree": {
+      "mean PR-AUC": 0.8489,
+      "std across folds": 0.0478
+    }
+  }
+}

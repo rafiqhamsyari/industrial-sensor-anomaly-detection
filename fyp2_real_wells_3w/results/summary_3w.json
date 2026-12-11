@@ -1,0 +1,10 @@
+{
+ "windows": 58659,
+ "wells": 40,
+ "fault_share": 0.17993828738982937,
+ "normal_only_wells": 12,
+ "window_seconds": 300,
+ "files": 1119,
+ "best_by_f1": "Random Forest",
+ "best_by_pr_auc": "Logistic Regression"
+}

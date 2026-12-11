@@ -1,0 +1,11 @@
+Model,Strategy,pr_auc
+Gradient Boosting,No handling,0.19234763998599932
+Gradient Boosting,Class weights,0.20056495951719733
+Random Forest,No handling,0.20122452734412902
+Random Forest,Class weights,0.19536092153347384
+Decision Tree,No handling,0.2104135170646388
+Decision Tree,Class weights,0.14319449464011638
+Logistic Regression,No handling,0.2281503573889714
+Logistic Regression,Class weights,0.19736484808699714
+SVM (RBF),No handling,0.1567979879691907
+SVM (RBF),Class weights,0.1565373641800547

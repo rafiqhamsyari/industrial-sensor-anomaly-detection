@@ -1,0 +1,9 @@
+,Gradient Boosting,Random Forest,Isolation Forest
+Air temperature [K],0.0058,0.0109,0.0153
+Process temperature [K],0.0066,-0.0025,-0.0017
+Rotational speed [rpm],0.3998,0.3599,-0.038
+Torque [Nm],0.0244,0.0283,0.0536
+Tool wear [min],0.0688,0.0344,0.0302
+Temp difference [K],0.3468,0.2683,0.0513
+Power [W],0.2104,0.1274,0.0415
+Wear x Torque,0.1863,0.1375,0.0947

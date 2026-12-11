@@ -1,0 +1,15 @@
+Model A,Model B,Metric,Diff (A-B),95% CI,Clear?
+Gradient Boosting,Random Forest,f1,-0.012267368041225302,"[-0.12, 0.06]",no
+Gradient Boosting,Random Forest,pr_auc,-0.008876887358129693,"[-0.13, 0.04]",no
+Gradient Boosting,Decision Tree,f1,0.048571765881773143,"[0.01, 0.09]",yes
+Gradient Boosting,Decision Tree,pr_auc,-0.018065877078639464,"[-0.11, 0.06]",no
+Random Forest,Decision Tree,f1,0.060839133922998445,"[-0.03, 0.19]",no
+Random Forest,Decision Tree,pr_auc,-0.009188989720509771,"[-0.07, 0.08]",no
+Random Forest,SVM (RBF),f1,0.15693007370412526,"[0.04, 0.32]",yes
+Random Forest,SVM (RBF),pr_auc,0.04442653937493832,"[-0.02, 0.22]",no
+Gradient Boosting,SVM (RBF),f1,0.14466270566289996,"[0.05, 0.26]",yes
+Gradient Boosting,SVM (RBF),pr_auc,0.035549652016808625,"[-0.02, 0.14]",no
+Gradient Boosting,Logistic Regression,f1,0.045109467103483514,"[-0.04, 0.14]",no
+Gradient Boosting,Logistic Regression,pr_auc,-0.035802717402972084,"[-0.22, 0.12]",no
+Random Forest,Isolation Forest,f1,-0.047721318505728916,"[-0.25, 0.15]",no
+Random Forest,Isolation Forest,pr_auc,-0.056492224133804475,"[-0.32, 0.15]",no
